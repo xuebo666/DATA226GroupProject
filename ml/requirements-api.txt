@@ -1,0 +1,11 @@
+pyspark
+mlflow
+transformers
+accelerate
+safetensors
+fastapi
+uvicorn[standard]
+python-dotenv
+pandas
+pyarrow
+scikit-learn

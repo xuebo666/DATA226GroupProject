@@ -9,3 +9,16 @@ mlruns/
 .DS_Store
 __pycache__/
 .vscode
+
+ml/mlflow.db
+ml/mlruns/
+ml/mlartifacts/
+
+ml/data/formal
+ml/data/processed
+
+models/
+
+ml/notebook/mlflow.db
+ml/notebook/mlruns
+

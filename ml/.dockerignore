@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+notebook/
+notebooks/
+data/
+mlruns/
+mlflow.db
+mlflow_*.db
+.env

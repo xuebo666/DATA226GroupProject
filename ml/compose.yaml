@@ -1,0 +1,18 @@
+services:
+  api:
+    image: chingtu/amazon-review-api:latest
+    container_name: amazon-review-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  streamlit:
+    image: chingtu/amazon-review-streamlit:latest
+    container_name: amazon-review-streamlit
+    ports:
+      - "8501:8501"
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
