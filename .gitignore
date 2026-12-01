@@ -9,6 +9,7 @@ mlruns/
 .DS_Store
 __pycache__/
 .vscode
+compose.yaml
 
 ml/mlflow.db
 ml/mlruns/
