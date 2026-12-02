@@ -401,7 +401,7 @@ dbt build --profiles-dir . --target prod
 ```bash
 python ml/data/export_snowflake.py
 python ml/training/train_lr.py                        # in-category and temporal
-python ml/training/train_svm.py                       # temporal only
+python ml/training/train_svm.py                       # in-category and temporal
 python ml/training/train_bert.py --split in_category
 python ml/training/train_bert.py --split temporal
 ```
