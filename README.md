@@ -21,8 +21,7 @@ Star ratings are easy to compare, but the reasons behind them are in the review 
 | Experiment | Question | Design | Status |
 |---|---|---|---|
 | 1. In-category | How well can we predict ratings in familiar categories? | 80/20 split within each category | Splits built; balanced demo run on all categories together. Per-category results are still to do. |
-| 2. Cross-category | Does a model trained on one category work on another? | 12 train → test pairs | Pairs built in dbt; model training is still to do. |
-| 3. Temporal | Does a model trained on older reviews work on newer ones? | Train on 2000–2012, test on 2013–2015 | Splits and training scripts built; no results are saved in this repository. |
+| 2. Temporal | Does a model trained on older reviews work on newer ones? | Train on 2000–2012, test on 2013–2015 | Splits and training scripts built; no results are saved in this repository. |
 
 ## 3. Dataset
 
