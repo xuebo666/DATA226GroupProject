@@ -16,12 +16,13 @@ Xuebo Zhou
 
 Star ratings are easy to compare, but the reasons behind them are in the review text. Customers may also describe different products in different ways.
 
-**Main question:** Can review text predict a 1–5 star rating, and does what a model learns in one product category carry over to another?
+**Main question:** Can review text alone predict a 1–5 star rating, and what in the data makes that prediction hard to trust?
 
-| Experiment | Question | Design | Status |
+| Part | Question | Approach | Status |
 |---|---|---|---|
-| 1. In-category | How well can we predict ratings in familiar categories? | 80/20 split within each category | Splits built; balanced demo run on all categories together. Per-category results are still to do. |
-| 2. Temporal | Does a model trained on older reviews work on newer ones? | Train on 2000–2012, test on 2013–2015 | Splits and training scripts built; no results are saved in this repository. |
+| 1. Prediction | How well do LR, SVM and BERT predict the rating from text? | Train on review text, evaluate on held-out reviews | Balanced demo run on all categories together (BERT 59.0% accuracy). Per-category results are still to do. |
+| 2. Data risks | What could make a model's score misleading? | EDA on all 18M reviews | Done: ratings are mostly 5 stars, categories cover different years, and some reviews state the rating in the text. |
+| 3. Change over time | Does a model trained on older reviews work on newer ones? | Train on 2000–2012, test on 2013–2015 | Splits and training scripts built; no results are saved in this repository. |
 
 ## 3. Dataset
 
